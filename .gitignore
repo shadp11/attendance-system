@@ -23,3 +23,5 @@ captures/
 
 # Firebase
 app/google-services.json
+
+*.jks
